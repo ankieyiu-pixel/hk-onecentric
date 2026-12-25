@@ -449,10 +449,18 @@ footer { background: #191210; color: var(--text-muted); padding: 3rem 2rem 2rem;
     .nav-links { display: none; width: 100%; padding: 0.8rem 0 0.5rem; flex-wrap: wrap; gap: 0.7rem 1rem; justify-content: space-between; }
     .nav-links.open { display: flex; }
     .nav-wa-circle { width: 54px; height: 54px; }
-    .hero { padding: 115px 1.2rem 3.2rem; align-items: flex-end; background-position: 62% center; }
-    .hero::before { background: linear-gradient(0deg, rgba(24,16,13,.90) 0%, rgba(24,16,13,.66) 42%, rgba(24,16,13,.18) 74%, rgba(24,16,13,0) 100%); }
-    .hero-logo { display: none; }
-    .hero-badge { font-size: 0.74rem; letter-spacing: 0.08em; }
+    .hero { padding: 235px 1.2rem 3.2rem; align-items: flex-end; background-image: url('images/cover-mobile.jpg'); background-position: center center; }
+    .hero::before {
+        background:
+            radial-gradient(ellipse 64% 23% at 50% 17%, rgba(20,13,10,.68) 0%, rgba(20,13,10,.34) 62%, rgba(20,13,10,0) 100%),
+            linear-gradient(0deg, rgba(20,13,10,.94) 0%, rgba(20,13,10,.82) 48%, rgba(20,13,10,.26) 78%, rgba(20,13,10,0) 100%);
+    }
+    .hero-logo {
+        display: block; position: absolute; top: 72px; left: 50%; transform: translateX(-50%);
+        width: min(50vw, 195px); height: auto; margin: 0; animation: none; z-index: 2;
+        filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.95)) drop-shadow(0 2px 16px rgba(0, 0, 0, 0.95));
+    }
+    .hero-badge { font-size: 0.74rem; letter-spacing: 0.08em; background: rgba(35, 26, 22, 0.72); }
     .hero-stats { gap: 0.9rem 1.5rem; }
     .hero-stat .num { font-size: 1.25rem; }
     .btn-group { flex-direction: column; }
