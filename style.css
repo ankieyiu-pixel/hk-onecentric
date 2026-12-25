@@ -105,8 +105,9 @@ button, input, select, textarea { font-family: inherit; }
     inset: 0;
     z-index: -1;
     background:
-        linear-gradient(90deg, rgba(24, 16, 13, 0.88) 0%, rgba(24, 16, 13, 0.66) 38%, rgba(24, 16, 13, 0.14) 72%, rgba(24, 16, 13, 0.05) 100%),
-        linear-gradient(0deg, rgba(24, 16, 13, 0.92) 0%, rgba(24, 16, 13, 0.25) 42%, rgba(24, 16, 13, 0.35) 100%);
+        radial-gradient(ellipse 78% 72% at 12% 100%, rgba(24, 16, 13, 0.92) 0%, rgba(24, 16, 13, 0.58) 42%, rgba(24, 16, 13, 0) 100%),
+        linear-gradient(90deg, rgba(24, 16, 13, 0.86) 0%, rgba(24, 16, 13, 0.62) 32%, rgba(24, 16, 13, 0.12) 58%, rgba(24, 16, 13, 0) 76%),
+        linear-gradient(0deg, rgba(24, 16, 13, 0.16) 0%, rgba(24, 16, 13, 0) 32%);
 }
 .hero-inner { width: 100%; max-width: 1280px; margin: 0 auto; }
 .hero-badge {
@@ -154,8 +155,8 @@ button, input, select, textarea { font-family: inherit; }
     margin-bottom: 2rem;
     animation: fadeUp 1s ease-out 0.48s both;
 }
-.hero-stat .num { font-size: clamp(1.35rem, 2.4vw, 1.85rem); font-weight: 700; color: var(--copper-light); line-height: 1.25; }
-.hero-stat .lbl { font-size: 0.76rem; color: var(--text-light); opacity: 0.85; letter-spacing: 0.04em; }
+.hero-stat .num { font-size: clamp(1.35rem, 2.4vw, 1.85rem); font-weight: 700; color: var(--copper-light); line-height: 1.25; text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55); }
+.hero-stat .lbl { font-size: 0.76rem; color: var(--text-light); opacity: 0.85; letter-spacing: 0.04em; text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6); }
 .btn-group { display: flex; flex-wrap: wrap; gap: 0.9rem; }
 .hero .btn-group { animation: fadeUp 1s ease-out 0.56s both; }
 .btn-wa {
