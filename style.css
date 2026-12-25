@@ -418,9 +418,10 @@ footer { background: #191210; color: var(--text-muted); padding: 3rem 2rem 2rem;
     padding: 0.75rem 1.15rem; display: flex; align-items: center; gap: 0.5rem;
     font-size: 0.88rem; font-weight: 700;
     box-shadow: 0 8px 28px rgba(37,211,102,.42);
-    transition: transform .25s;
+    transition: transform .25s, opacity .25s;
 }
 .float-wa:hover { transform: translateY(-3px); color: #fff; }
+.float-wa.is-hidden { opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(12px); }
 .float-wa svg { width: 21px; height: 21px; }
 
 /* ===== LIGHTBOX ===== */
@@ -464,7 +465,7 @@ footer { background: #191210; color: var(--text-muted); padding: 3rem 2rem 2rem;
         filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.95)) drop-shadow(0 2px 16px rgba(0, 0, 0, 0.95));
     }
     .hero-badge { font-size: 0.74rem; letter-spacing: 0.08em; background: rgba(35, 26, 22, 0.72); }
-    .hero-stats { gap: 0.9rem 1.5rem; }
+    .hero-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.95rem 1.25rem; }
     .hero-stat .num { font-size: 1.25rem; }
     .btn-group { flex-direction: column; }
     .btn-wa, .btn-outline { width: 100%; }

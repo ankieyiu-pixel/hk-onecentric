@@ -27,6 +27,22 @@
         });
     });
 
+    // Hide floating WhatsApp button while the hero CTA button is on screen (mobile),
+    // so it never covers the main booking button.
+    var floatWa = document.querySelector('.float-wa');
+    var heroCta = document.querySelector('.hero .btn-group');
+    if (floatWa && heroCta) {
+        var mqMobile = window.matchMedia('(max-width: 760px)');
+        var updateFloat = function () {
+            var r = heroCta.getBoundingClientRect();
+            var ctaVisible = r.top < window.innerHeight - 24 && r.bottom > 0;
+            floatWa.classList.toggle('is-hidden', mqMobile.matches && ctaVisible);
+        };
+        window.addEventListener('scroll', updateFloat, { passive: true });
+        window.addEventListener('resize', updateFloat);
+        updateFloat();
+    }
+
     // Lightbox
     var lb = document.getElementById('lightbox');
     var lbImg = document.getElementById('lbImg');
