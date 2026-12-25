@@ -173,6 +173,9 @@ button, input, select, textarea { font-family: inherit; }
 }
 .btn-wa:hover { transform: translateY(-2px); box-shadow: 0 12px 38px rgba(37, 211, 102, 0.48); color: #fff; }
 .btn-wa svg { width: 21px; height: 21px; flex-shrink: 0; }
+.btn-label { display: flex; flex-direction: column; align-items: center; line-height: 1.25; }
+.btn-zh { font-size: 1rem; font-weight: 700; letter-spacing: 0.03em; }
+.btn-en { font-size: 0.74rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.92; margin-top: 0.12rem; }
 .btn-outline {
     display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
     background: rgba(35, 26, 22, 0.45); color: var(--copper-light);
