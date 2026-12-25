@@ -92,7 +92,7 @@ button, input, select, textarea { font-family: inherit; }
     display: flex;
     align-items: flex-end;
     padding: 130px 2rem 5rem;
-    background-image: url('images/cover.jpg');
+    background-image: url('images/cover@2x.jpg');
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
@@ -228,7 +228,10 @@ section { padding: 5rem 2rem; position: relative; }
     margin-top: 1.3rem; padding: 1rem 1.3rem; border: 1px solid rgba(232,180,139,.35);
     border-radius: 14px; background: rgba(0,0,0,.18); display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
 }
-.phone-card .num { font-size: 1.65rem; font-weight: 800; color: var(--copper-light); letter-spacing: 0.06em; line-height: 1.2; }
+.phone-card .num { font-size: 1.65rem; font-weight: 800; color: #fff; letter-spacing: 0.06em; line-height: 1.2; }
+.ph-num { color: #fff; font-weight: 600; }
+.light .ph-num, .light-alt .ph-num, .wa-card .ph-num { color: var(--espresso); font-weight: 600; }
+a[x-apple-data-detectors], .x-apple-data-detectors-result { color: inherit !important; text-decoration: none !important; }
 .phone-card .cap { font-size: 0.76rem; color: var(--text-muted); }
 
 .wa-card {
@@ -404,7 +407,7 @@ footer { background: #191210; color: var(--text-muted); padding: 3rem 2rem 2rem;
 .footer-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; padding-bottom: 1.8rem; border-bottom: 1px solid rgba(232,180,139,.15); margin-bottom: 1.6rem; }
 .footer-top img { height: 48px; width: auto; }
 .footer-contact { text-align: right; }
-.footer-contact .big { font-size: 1.35rem; font-weight: 800; color: var(--copper-light); letter-spacing: .05em; }
+.footer-contact .big { font-size: 1.35rem; font-weight: 800; color: #fff; letter-spacing: .05em; }
 .disclaimer { font-size: 0.72rem; color: #8E7D70; }
 .disclaimer strong { color: var(--text-light); }
 
@@ -449,7 +452,7 @@ footer { background: #191210; color: var(--text-muted); padding: 3rem 2rem 2rem;
     .nav-links { display: none; width: 100%; padding: 0.8rem 0 0.5rem; flex-wrap: wrap; gap: 0.7rem 1rem; justify-content: space-between; }
     .nav-links.open { display: flex; }
     .nav-wa-circle { width: 54px; height: 54px; }
-    .hero { padding: 235px 1.2rem 3.2rem; align-items: flex-end; background-image: url('images/cover-mobile.jpg'); background-position: center center; }
+    .hero { padding: 235px 1.2rem 3.2rem; align-items: flex-end; background-image: url('images/cover-mobile@2x.jpg'); background-position: center center; }
     .hero::before {
         background:
             radial-gradient(ellipse 64% 23% at 50% 17%, rgba(20,13,10,.68) 0%, rgba(20,13,10,.34) 62%, rgba(20,13,10,0) 100%),
